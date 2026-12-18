@@ -1,0 +1,23 @@
+# Frontend build output and dependencies
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+
+# Backend build output
+backend/target/
+
+# Local H2 database files
+backend/data/*.mv.db
+backend/data/*.trace.db
+
+# Generated E2E results, reports, and screenshots
+e2e/results/
+reports/
+docs/verification/*.png
+docs/verification/e2e-screenshots/
+
+# Local tool state and logs
+.playwright-cli/
+*.log
+.DS_Store
+sim-result.yaml

@@ -1,0 +1,25 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  font-family: Roboto, Inter, system-ui, sans-serif;
+  color: #1A1A1A;
+  background: #F5F6F7;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+body { margin: 0; min-width: 320px; min-height: 100vh; background: #F5F6F7; }
+
+@layer components {
+  .card-surface { @apply rounded-xl border border-slate-200 bg-white shadow-card; }
+  .num { @apply font-mono tabular-nums; }
+  .label { @apply text-[11px] font-semibold uppercase tracking-[0.12em] text-slate-500; }
+  .field { @apply w-full rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm text-slate-900 outline-none transition focus:border-hsbc-red focus:ring-2 focus:ring-hsbc-red/15; }
+  .btn-primary { @apply cursor-pointer rounded-lg bg-hsbc-red px-4 py-2 text-sm font-semibold text-white transition hover:bg-hsbc-dark active:scale-[.98] disabled:cursor-not-allowed disabled:bg-slate-300; }
+  .btn-ghost { @apply cursor-pointer rounded-lg border border-slate-300 bg-white px-3 py-2 text-sm font-medium text-slate-700 transition hover:border-hsbc-red hover:text-hsbc-red; }
+  .table-head { @apply border-b border-slate-200 bg-slate-50 px-3 py-2 text-left text-[11px] font-semibold uppercase tracking-wider text-slate-500; }
+  .table-cell { @apply border-b border-slate-100 px-3 py-2 text-sm text-slate-700; }
+}
